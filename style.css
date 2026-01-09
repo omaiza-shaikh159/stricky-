@@ -1,0 +1,17 @@
+.container{ 
+background-color: plum;
+width: 300px;
+height: 300px;
+border-radius: 50%;
+box-shadow:30px 30px 20px gray ;
+position: fixed;
+left:180px;
+bottom: 0px;
+
+}
+.stricky{ 
+background-color:aqua ;
+border: 3px solid seagreen;
+color:white ;
+position: relative;
+}
